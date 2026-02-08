@@ -1,0 +1,51 @@
+{
+  "name": "multi-monitor-tray-manager",
+  "version": "1.0.0",
+  "description": "A simple tray app that let you manage main display",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EpictetusBarrel/multi-monitor-tray-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EpictetusBarrel/multi-monitor-tray-manager/issues"
+  },
+  "homepage": "https://github.com/EpictetusBarrel/multi-monitor-tray-manager#readme",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "tauri": "tauri",
+    "tauri:build": "tauri build",
+    "tauri:dev": "tauri dev",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "vitest"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-autostart": "^2.5.1",
+    "@tauri-apps/plugin-opener": "^2",
+    "lucide-solid": "^0.563.0",
+    "solid-js": "^1.9.3",
+    "solid-toast": "^0.5.0"
+  },
+  "devDependencies": {
+    "@solidjs/testing-library": "^0.8.10",
+    "@tauri-apps/cli": "^2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@typescript-eslint/eslint-plugin": "^8.53.1",
+    "@typescript-eslint/parser": "^8.53.1",
+    "eslint": "^9.39.2",
+    "eslint-plugin-solid": "^0.14.5",
+    "jsdom": "^27.4.0",
+    "prettier": "^3.8.1",
+    "typescript": "~5.6.2",
+    "typescript-eslint": "^8.53.1",
+    "vite": "^6.0.3",
+    "vite-plugin-solid": "^2.11.0",
+    "vitest": "^4.0.18"
+  }
+}
